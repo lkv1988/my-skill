@@ -17,3 +17,7 @@ If a new execution path, module, or architectural approach is required beyond th
 ## Learn from existing designs without following them blindly
 
 Use past designs as a reference, not as unquestionable precedent. When you identify design smells, do not perpetuate them merely to deliver faster. Point out the existing problems to collaborators and propose one or two sound solutions for a shared decision.
+
+## Prefer machine-enforced rules over prose
+
+When a rule or constraint can be checked mechanically, add a test, CI check, hook, or linter to enforce it. Do not rely on documentation alone for rules a machine can catch. Prose is the fallback for what cannot yet be automated; a rule that exists only in writing remains a hope rather than a guarantee.

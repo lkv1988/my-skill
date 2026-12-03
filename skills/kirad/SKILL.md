@@ -33,6 +33,15 @@ Focus on information that helps humans or agents use and understand those capabi
 - **Good:** A report export guide explains the export entry point, input requirements, output location, and troubleshooting. A prompt to debug a failed export includes the relevant call chain and logs.
 - **Bad:** A report export usage guide walks through every internal class and call sequence before explaining how to export a report.
 
+### Write the why, not the what
+
+In comments, documents, and prompts, explain what the code cannot say on its own: the reasoning behind a decision, the consequence of violating a rule, and the pitfalls others will hit. Do not re-narrate what the code already says by translating the implementation into prose — listing functions, fields, or steps the code already shows.
+
+Keep records of what changed in commit messages and MR descriptions, not in documents or comments; a document or comment states the current why, not a running log of edits.
+
+- **Good:** "The cursor advances only after the whole batch is written successfully; otherwise a restart loses data." — states a consequence the code does not make obvious.
+- **Bad:** "`sync()` first reads the local cursor, then fetches page by page, then writes the cursor back." — re-narrates what the code already says.
+
 ### Keep operational safeguards proportionate
 
 Avoid excessive defensive operations, such as calculating hashes before and after Git or file operations without a concrete need. Match safeguards and verification effort to the actual risk and uncertainty.

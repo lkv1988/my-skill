@@ -18,3 +18,10 @@ Investigate beyond surface observations and establish the actual root cause befo
 Do not use inappropriate mocks to bypass failing behavior or make tests pass while leaving the underlying problem unresolved.
 
 The underlying goal is to keep the engineering project correct as it evolves, rather than merely make the immediate task appear complete. A superficial fix or a passing test result does not establish that the problem has been resolved.
+
+## Resolve conflicts between documentation and code against confirmed constraints
+
+When a document and the code disagree, first verify what the code actually does. Then judge against the constraint that has been confirmed, and fix whichever is wrong — the code or the stale document. Do not silently weaken a confirmed constraint to match the current implementation.
+
+- **Good:** Code calls the network on a hot path, violating a documented hook constraint. Fix the code, not the document.
+- **Bad:** Rewriting the document to "allow networking" so that it matches the offending code.

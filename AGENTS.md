@@ -31,7 +31,7 @@ A skill is not delivered until every surface that mentions it is updated; a stal
 
    Run it in a throwaway directory if you do not want the skill installed locally, then confirm the skill appears at `https://www.skills.sh/lkv1988/my-skill`.
 
-5. Keep the README badges pointed at the repository page (`https://www.skills.sh/lkv1988/my-skill`), not at an individual skill.
+5. Keep the README badges pointed at the repository page (`https://www.skills.sh/lkv1988/my-skill`), not at an individual skill, and only keep badges whose target actually shows something about this repository. skills.sh has no per-skill audit report, so an audits badge would link to a leaderboard these skills are absent from.
 
 On rename or removal, update the same surfaces; a skill listed in the README but absent from `skills/` (or the reverse) is a defect.
 

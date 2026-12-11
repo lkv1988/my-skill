@@ -13,6 +13,7 @@
 | Skill | 名称 | 用途 |
 | --- | --- | --- |
 | [kirad](skills/kirad/SKILL.zh.md) | Keep It Right, Avoid Dirty Code | 面向方案设计、开发、测试与问题修复的工程实践指引。 |
+| [e3](skills/e3/SKILL.zh.md) | 3 分钟讲明白 | 把某件事讲给完全零基础的新人，让 TA 在 3 分钟内看懂。 |
 
 ## 目录结构
 

@@ -13,6 +13,7 @@ A personal collection of reusable agent skills, developed and refined through ev
 | Skill | Name | Purpose |
 | --- | --- | --- |
 | [kirad](skills/kirad/SKILL.md) | Keep It Right, Avoid Dirty Code | Engineering guidance for design, development, testing, and problem fixing. |
+| [e3](skills/e3/SKILL.md) | Explain it in 3 minutes | Explain something to a complete newcomer so they understand it within 3 minutes. |
 
 ## Structure
 

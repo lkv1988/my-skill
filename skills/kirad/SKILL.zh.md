@@ -1,6 +1,5 @@
 ---
 name: kirad
-license: MIT
 description: "面向开发、测试与问题修复的工程指引，涵盖方案设计、功能迭代，以及为人或 Agent 编写文档或 Prompt。"
 ---
 

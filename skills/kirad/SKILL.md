@@ -1,6 +1,5 @@
 ---
 name: kirad
-license: MIT
 description: "Engineering guidance for development, testing, and problem fixing, including solution design, feature iteration, and writing documents or prompts for humans or agents."
 ---
 

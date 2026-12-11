@@ -1,8 +1,8 @@
 # My Skills
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![skills.sh](https://skills.sh/b/lkv1988/my-skill)](https://www.skills.sh/lkv1988/my-skill/kirad)
-[![Security audits](https://img.shields.io/badge/Security_audits-View_reports-blue.svg)](https://www.skills.sh/lkv1988/my-skill/kirad)
+[![skills.sh](https://skills.sh/b/lkv1988/my-skill)](https://www.skills.sh/lkv1988/my-skill)
+[![Security audits](https://img.shields.io/badge/Security_audits-View_reports-blue.svg)](https://www.skills.sh/lkv1988/my-skill)
 
 [English](README.md)
 
@@ -32,10 +32,14 @@ skills/
 
 ## 使用方式
 
-通过 [Skills CLI](https://github.com/vercel-labs/skills) 将 KIRAD 安装到项目中。需要 Node.js 22.20 或更高版本及 npm。
+通过 [Skills CLI](https://github.com/vercel-labs/skills) 安装本集合中的技能。需要 Node.js 22.20 或更高版本及 npm。
 
 ```bash
-npx skills add lkv1988/my-skill --skill kirad
+# 安装集合中的全部技能
+npx skills add lkv1988/my-skill
+
+# 只安装单个技能，从上方表格中选取
+npx skills add lkv1988/my-skill --skill <skill-name>
 ```
 
 按照安装提示选择所用 Agent。添加 `--global` 可在各项目中使用。

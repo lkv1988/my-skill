@@ -1,8 +1,8 @@
 # My Skills
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![skills.sh](https://skills.sh/b/lkv1988/my-skill)](https://www.skills.sh/lkv1988/my-skill/kirad)
-[![Security audits](https://img.shields.io/badge/Security_audits-View_reports-blue.svg)](https://www.skills.sh/lkv1988/my-skill/kirad)
+[![skills.sh](https://skills.sh/b/lkv1988/my-skill)](https://www.skills.sh/lkv1988/my-skill)
+[![Security audits](https://img.shields.io/badge/Security_audits-View_reports-blue.svg)](https://www.skills.sh/lkv1988/my-skill)
 
 [简体中文](README.zh.md)
 
@@ -32,15 +32,19 @@ Skills are kept in a flat directory structure. This README serves as the index a
 
 ## Using the Skills
 
-Install KIRAD in your project with the [Skills CLI](https://github.com/vercel-labs/skills). Requires Node.js 22.20 or later and npm.
+Install skills from this collection with the [Skills CLI](https://github.com/vercel-labs/skills). Requires Node.js 22.20 or later and npm.
 
 ```bash
-npx skills add lkv1988/my-skill --skill kirad
+# Every skill in this collection
+npx skills add lkv1988/my-skill
+
+# A single skill, picked from the table above
+npx skills add lkv1988/my-skill --skill <skill-name>
 ```
 
-Follow the installer prompts to select your agent. Add `--global` to make the skill available across projects.
+Follow the installer prompts to select your agent. Add `--global` to make the skills available across projects.
 
-Read the skill's `SKILL.md` for its guidance and references.
+Read a skill's `SKILL.md` for its guidance and references.
 
 ## License
 

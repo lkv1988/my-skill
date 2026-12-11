@@ -6,8 +6,6 @@ description: "面向开发、测试与问题修复的工程指引，涵盖方案
 
 # Keep It Right, Avoid Dirty Code
 
-[English](SKILL.md)
-
 ## Common Sense（基本常识）
 
 ### 以平等协同的方式工作，保持独立判断

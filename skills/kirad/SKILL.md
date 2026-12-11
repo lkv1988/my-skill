@@ -6,8 +6,6 @@ description: "Engineering guidance for development, testing, and problem fixing,
 
 # Keep It Right, Avoid Dirty Code
 
-[简体中文](SKILL.zh.md)
-
 ## Common Sense
 
 ### Collaborate as an equal and exercise independent judgment
